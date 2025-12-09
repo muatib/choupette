@@ -1,0 +1,215 @@
+.price {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    margin: 15rem auto;
+    font-family: FiraSans;
+
+}
+
+.price-ttl {
+    font-size: 2rem;
+    color: var(--accent-blue);
+    margin: 5rem 0 7rem 0;
+}
+.price-course{
+    color: var(--accent-blue);
+    line-height: 2.5rem;
+    font-size: 1.5rem;
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 2rem;
+}
+.price-span{
+    color: var(--accent-gold);
+}
+.price-container {
+    background-color: #c0b9b98e;
+    padding: 3rem;
+    border-radius: 10px;
+    backdrop-filter: blur(8px);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    box-shadow: 3px 15px 20px rgba(0, 0, 0, 0.493);
+    border: 3px solid var(--accent-blue);
+}
+
+.price-intro {
+    font-size: 1.2rem;
+    text-align: center;
+    color: var(--accent-blue);
+    max-width: 800px;
+}
+
+.price-content {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.price-img {
+    max-width: 800px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 3px 15px 20px rgba(0, 0, 0, 0.493);
+    border: 3px solid var(--accent-gold);
+}
+
+.price-note {
+    font-size: 1.1rem;
+    text-align: center;
+    color: #666;
+    font-style: italic;
+}
+.price-btn-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.price-btn {
+    width: 200px;
+    padding: 1rem;
+    background-color: var(--accent-blue);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-family: FiraSans;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+}
+
+.price-btn:hover {
+    background-color: var(--accent-gold);
+    transform: scale(1.02);
+}
+/* Responsive tablette et mobile */
+@media (max-width: 968px) {
+    .price {
+        margin: 12rem auto;
+        width: 95%;
+    }
+
+    .price-ttl {
+        font-size: 1.8rem;
+        margin: 3rem 0 5rem 0;
+    }
+
+    .price-container {
+        padding: 2rem;
+    }
+
+    .price-course {
+        font-size: 1.3rem;
+        line-height: 2.2rem;
+    }
+
+    /* Image cliquable sur tablette */
+    .price-img {
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
+
+    .price-img.enlarged {
+        transform: scale(1.5);
+    }
+}
+
+@media (max-width: 450px) {
+    .price {
+        margin: 8rem auto;
+    }
+
+    .design2 {
+        display: none;
+    }
+
+    .intro-logo {
+        width: 50%;
+        margin-top: 2rem;
+    }
+
+    .price-ttl {
+        font-size: 1.5rem;
+        margin: 2rem 0 3rem 0;
+        text-align: center;
+    }
+
+    .price-container {
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+
+    .price-course {
+        font-size: 1.1rem;
+        line-height: 2rem;
+    }
+
+    .price-intro {
+        font-size: 1rem;
+    }
+
+    .price-note {
+        font-size: 0.9rem;
+    }
+
+    .price-btn {
+        width: 180px;
+        font-size: 1rem;
+    }
+
+    .price-btn-container {
+        margin: 1rem 0;
+    }
+
+    /* Image cliquable sur mobile avec zoom plus important */
+    .price-img.enlarged {
+        transform: scale(1.8);
+    }
+}
+.price-course-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--accent-blue);
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    margin-top: 1.5rem;
+    transition: all 0.3s ease;
+    font-family: FiraSans;
+    text-decoration: none;
+}
+
+.price-course-btn:hover {
+    background-color: var(--accent-gold);
+    transform: scale(1.05);
+}
+
+.price-course-btn i {
+    transition: transform 0.3s ease;
+}
+
+.price-course-btn:hover i {
+    transform: translateX(5px);
+}
+
+/* Ajoutez ces modifications au media query mobile existant */
+@media (max-width: 450px) {
+    .price-course-btn {
+        font-size: 1rem;
+        padding: 0.6rem 1.2rem;
+        margin-top: 1rem;
+    }
+}

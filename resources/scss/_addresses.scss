@@ -1,0 +1,237 @@
+/* Conteneur principal */
+.address-form-container {
+    max-width: 800px;
+    margin: 20rem auto 2rem;
+    padding: 2rem;
+    background-color: #c0b9b98e;
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.address-form-container h1 {
+    text-align: center;
+    color: var(--accent-blue);
+    margin-bottom: 2rem;
+    font-family: FiraSans;
+}
+
+/* Grille pour le formulaire */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group.full-width {
+    grid-column: span 2;
+}
+
+.address-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--accent-blue);
+    font-family: FiraSans;
+}
+
+.address-form input[type="text"] {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid var(--accent-blue);
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: border-color 0.3s ease;
+}
+
+.address-form input:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+}
+
+/* Checkbox pour adresse par défaut */
+.checkbox-group {
+    grid-column: span 2;
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.checkbox-group label {
+    margin: 0;
+    margin-left: 0.5rem;
+    cursor: pointer;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+/* Actions du formulaire */
+.form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: FiraSans;
+    width: 15rem;
+}
+
+.btn-primary {
+    background-color: var(--accent-blue);
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-primary:hover, .btn-secondary:hover {
+    background-color: var(--accent-gold);
+    transform: scale(1.05);
+}
+
+/* Liste des adresses */
+.addresses-container {
+    max-width: 800px;
+    margin: 20rem auto 2rem;
+    padding: 2rem;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.addresses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.address-card {
+    background-color: #c0b9b98e;
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    padding: 1.5rem;
+    position: relative;
+    border: 2px solid var(--accent-blue);
+}
+
+.address-card.is-default {
+    border-color: var(--accent-gold);
+}
+
+.default-badge {
+    position: absolute;
+    top: -12px;
+    right: 10px;
+    background-color: var(--accent-gold);
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-family: FiraSans;
+}
+
+.address-content {
+    margin-bottom: 1rem;
+    color: var(--accent-blue);
+    font-family: FiraSans;
+}
+
+.address-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.btn-edit, .btn-delete {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: FiraSans;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-edit {
+    background-color: var(--accent-blue);
+    color: white;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-edit:hover, .btn-delete:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Message vide */
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    background-color: #c0b9b98e;
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    margin-top: 2rem;
+}
+
+.empty-state p {
+    color: var(--accent-blue);
+    font-family: FiraSans;
+    margin-bottom: 1.5rem;
+}
+.form-select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid var(--accent-blue);
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: border-color 0.3s ease;
+}
+
+.form-select:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+}
+
+input[type="tel"] {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid var(--accent-blue);
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: border-color 0.3s ease;
+}
+
+input[type="tel"]:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+}

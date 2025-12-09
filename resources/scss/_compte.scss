@@ -1,0 +1,184 @@
+.compte-container {
+    max-width: 800px;
+    margin: 20rem auto 2rem;
+    padding: 2rem;
+    background-color: #c0b9b98e;
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.compte-container h1 {
+    text-align: center;
+    color: var(--accent-blue);
+    margin-bottom: 2rem;
+    font-family: FiraSans;
+}
+
+.profile-info {
+    margin-top: 2rem;
+}
+
+.info-group {
+    margin-bottom: 1.5rem;
+}
+
+.info-group label {
+    display: block;
+    color: var(--accent-blue);
+    font-family: FiraSans;
+    margin-bottom: 0.5rem;
+}
+
+.info-group p {
+    font-size: 1.1rem;
+    padding: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 4px;
+}
+.addresses-section,
+.password-section {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #eee;
+}
+
+.addresses-section h2,
+.password-section h2 {
+    color: var(--accent-blue);
+    font-family: FiraSans;
+    margin-bottom: 1.5rem;
+}
+
+.address-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    border: 1px solid var(--accent-blue);
+}
+
+.address-card p {
+    margin: 0.25rem 0;
+}
+
+.no-address {
+    color: #666;
+    font-style: italic;
+}
+
+.password-form {
+    max-width: 500px;
+}
+
+.password-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.password-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--accent-blue);
+    font-family: FiraSans;
+}
+
+.alert {
+    margin-bottom: 2rem;
+}
+.address-actions {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 1rem;
+}
+
+.edit-btn,
+.default-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-family: FiraSans;
+    transition: all 0.3s ease;
+}
+
+.edit-btn {
+    background-color: var(--accent-blue);
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: var(--accent-gold);
+}
+
+.default-btn {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+}
+
+.default-btn:hover {
+    background-color: #e9ecef;
+}
+
+.edit-address-form {
+    padding: 1rem 0;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.edit-address-form .form-group {
+    margin-bottom: 1rem;
+}
+
+.edit-address-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--accent-blue);
+    font-family: FiraSans;
+}
+
+.edit-address-form input,
+.edit-address-form select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid var(--accent-blue);
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: border-color 0.3s ease;
+}
+
+.edit-address-form input:focus,
+.edit-address-form select:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.cancel-btn {
+    padding: 0.8rem 2rem;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    font-family: FiraSans;
+    transition: all 0.3s ease;
+}
+
+.cancel-btn:hover {
+    background-color: #e9ecef;
+}

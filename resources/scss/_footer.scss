@@ -1,0 +1,131 @@
+.footer-container {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    margin-top: 5%;
+    width: 100%;
+    font-family: FiraSans;
+    text-align: center;
+    line-height: 1.75rem;
+    font-size: 0.9rem;
+    padding: 2rem;
+    background-color: #c0b9b98e;
+    height: auto;
+    position: relative;
+    isolation: isolate;
+}
+.footer-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        var(--accent-gold) 80%,
+        transparent
+    );
+}
+
+.social-media {
+
+    transition: all 0.3s ease;
+
+}
+.faceb{
+    height: 40px;
+}
+.insta{
+    height: 50px;
+
+}
+.social-media:hover{
+    cursor: pointer;
+    transform: scale(1.3);
+}
+.social-media-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media screen and (max-width: 768px) {
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+        padding: 2rem 1rem;
+    }
+
+    .footer-container > div:first-child {
+        order: 3;
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid #ccc;
+    }
+
+    .social-media-container {
+        margin-top: 1rem;
+    }
+}
+/* FOOTER RESPONSIVE */
+
+/* Ajustements tablette */
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1.5rem;
+    }
+
+    .footer-container > div {
+        width: 100%;
+    }
+
+    .social-media-container {
+        gap: 1.5rem;
+        // margin: 1rem 0;
+    }
+
+    .faceb {
+        height: 35px;
+    }
+
+    .insta {
+        height: 45px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .footer-container {
+        padding: 1rem;
+        gap: 1rem;
+        font-size: 0.85rem;
+        line-height: 1.5rem;
+    }
+
+    .footer-container > div {
+        padding: 0.5rem 0;
+    }
+
+    .social-media-container {
+        gap: 1rem;
+    }
+
+    .faceb {
+        height: 30px;
+    }
+
+    .insta {
+        height: 40px;
+    }
+
+    .footer-container p {
+        // margin: 0.3rem 0;
+    }
+}

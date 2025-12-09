@@ -1,0 +1,89 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body{
+    margin: 0;
+    padding: 0 ;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+    font-size: 18px;
+    background-color: #e9e5e5;
+}
+html{
+    overflow-x: hidden;
+    width: 100%;
+    position: relative;
+}
+main{
+    min-height: 80vh;
+}
+:root{
+    --accent-gold : #bc9c22;
+    --accent-blue : #175f66;
+    --txt-white : #fff;
+}
+.lnk{
+    color: var(--accent-blue);
+    text-decoration: none;
+}
+.intro, .about, .realisations, .tarifs {
+    position: relative;
+    z-index: 0;
+}
+
+@font-face {
+    font-family: FiraSans;
+    src: url(../font/FiraSans.ttf);
+}
+
+.back-to-top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--accent-blue);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.back-to-top-btn.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top-btn:hover {
+    background-color: var(--accent-gold);
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Pour les mobiles */
+@media (max-width: 768px) {
+    .back-to-top-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+        bottom: 20px;
+        right: 20px;
+    }
+}

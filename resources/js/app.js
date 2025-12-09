@@ -1,0 +1,16 @@
+import './_caroussel.js';
+import './_burger.js';
+import './_cart.js';
+import './_password.js';
+import './_checkout.js';
+import './_compte.js';
+import './_payment.js';
+import './_top.js';
+import './_home.js';
+import './_couture.js';
+import './_realisations.js';
+import './_accessibility.js';
+import './_bootstrap.js';
+import './_livraisons.js';
+import './_relay-points.js';
+import './_shop.js';

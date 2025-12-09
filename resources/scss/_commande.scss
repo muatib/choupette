@@ -1,0 +1,253 @@
+// Ordre des détails de commande
+.order-details-container {
+    max-width: 1200px;
+    margin: 15% auto;
+    padding: 0 15px;
+}
+
+.order-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+
+    h1 {
+        margin: 0;
+        font-size: 1.8rem;
+        color: #333;
+    }
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.2s;
+
+    i {
+        margin-right: 5px;
+    }
+
+    &:hover {
+        color: darken(#007bff, 10%);
+        text-decoration: none;
+    }
+}
+
+// Layout principal
+.order-details-content {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 30px;
+}
+
+// Cards communs
+.order-info-card,
+.products-card,
+.notes-card,
+.address-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+// Titres
+.order-info-card h2,
+.products-card h2,
+.notes-card h2,
+.addresses-section h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 1.4rem;
+    color: #333;
+}
+
+.address-card h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    color: #444;
+}
+
+// Grid d'informations
+.order-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+
+    .label {
+        font-weight: 600;
+        color: #6c757d;
+        margin-bottom: 5px;
+        font-size: 0.9rem;
+    }
+
+    .value {
+        font-size: 1rem;
+    }
+}
+
+// Statuts
+.status-paid {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.status-pending,
+.status-pending_transfer,
+.status-pending_paypal {
+    color: #ffc107;
+    font-weight: 600;
+}
+
+// Adresses
+.addresses-section {
+    h2 {
+        margin-bottom: 15px;
+    }
+}
+
+.address-content {
+    font-size: 0.95rem;
+    line-height: 1.5;
+
+    .name {
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+
+    .phone {
+        margin-top: 10px;
+        color: #6c757d;
+    }
+}
+
+.not-available {
+    color: #6c757d;
+    font-style: italic;
+}
+
+// Produits
+.products-list {
+    margin-bottom: 20px;
+}
+
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+
+    &:last-child {
+        border-bottom: none;
+    }
+}
+
+.product-info {
+    h4 {
+        margin: 0 0 5px 0;
+        font-size: 1rem;
+        color: #333;
+    }
+}
+
+.product-quantity,
+.product-price {
+    margin: 2px 0;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.product-subtotal {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+// Résumé de la commande
+.order-summary {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+
+    &.total {
+        font-weight: 700;
+        font-size: 1.2rem;
+        margin-top: 15px;
+        padding-top: 15px;
+        border-top: 1px dashed #eee;
+        color: #333;
+    }
+}
+
+// Notes
+.notes-content {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 4px;
+    font-style: italic;
+    color: #6c757d;
+    line-height: 1.5;
+}
+
+// Responsive
+@media (max-width: 992px) {
+    .order-details-content {
+        grid-template-columns: 1fr;
+    }
+
+    .order-details-sidebar {
+        order: 1;
+    }
+
+    .order-details-main {
+        order: 2;
+    }
+}
+
+@media (max-width: 768px) {
+    .order-details-header {
+        flex-direction: column;
+        align-items: flex-start;
+
+        h1 {
+            margin-bottom: 15px;
+        }
+    }
+
+    .product-item {
+        flex-direction: column;
+        align-items: flex-start;
+
+        .product-subtotal {
+            margin-top: 10px;
+        }
+    }
+
+    .summary-row {
+        flex-direction: column;
+
+        span:last-child {
+            margin-top: 5px;
+            align-self: flex-end;
+        }
+    }
+}
